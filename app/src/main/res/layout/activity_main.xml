@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center|top"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome to Rock-Paper-Scissors!" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center|top"
+        android:text="Please choose your weapon:" />
+
+    <Button
+        android:id="@+id/rockButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rock" />
+
+    <Button
+        android:id="@+id/paperButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Paper" />
+
+    <Button
+        android:id="@+id/scissorsButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Scissors" />
+
+    <TextView
+        android:id="@+id/bothScore"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center|top" />
+
+    <TextView
+        android:id="@+id/playerChoice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center|top" />
+
+    <TextView
+        android:id="@+id/compChoice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center|top" />
+
+    <TextView
+        android:id="@+id/gameResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center|top" />
+
+</LinearLayout>
