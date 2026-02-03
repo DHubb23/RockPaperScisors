@@ -38,6 +38,7 @@ public class MainActivity extends AppCompatActivity {
                 playGame(Weapon.SCISSORS);
             }
         });
+        
 
     }
             private void playGame(Weapon playerWeapon){
